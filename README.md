@@ -23,4 +23,4 @@ Valoryx is a git-native documentation platform. Single Go binary, bidirectional 
 
 ## License
 
-Valoryx is licensed under the [Business Source License 1.1](https://mariadb.com/bsl11/) (BSL 1.1), which converts to Apache 2.0 after 3 years.
+DocPlatform is proprietary software by Valoryx. The Community Edition is free for teams of up to 5 editors and 3 workspaces. See [Terms of Service](https://valoryx.org/terms) for full details.
